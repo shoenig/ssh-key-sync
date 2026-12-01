@@ -1,9 +1,9 @@
 module github.com/shoenig/ssh-key-sync
 
-go 1.26
+go 1.27
 
 require (
-	cattlecloud.net/go/babycli v0.2.0
+	cattlecloud.net/go/babycli v0.2.3
 	github.com/hashicorp/go-set/v3 v3.0.1
 	github.com/shoenig/go-landlock v1.3.1
 	github.com/shoenig/test v1.13.2
@@ -11,7 +11,7 @@ require (
 )
 
 require (
-	cattlecloud.net/go/stacks v1.1.0 // indirect
+	cattlecloud.net/go/stacks v1.1.3 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/gojuno/minimock/v3 v3.4.7 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
